@@ -6,7 +6,7 @@ A macOS menu-bar app that turns every device your hub exports over network MIDI 
 Published by Sørby Service Senter. Website: https://wifimidibridge.superandreas.com
 
 - **Problems and questions:** [open an issue](../../issues). Issues are public, so leave out passwords and personal details.
-- **Download:** the first release is not published yet. It will appear under [Releases](../../releases).
+- **Download:** [latest release](../../releases/latest).
 - **[Privacy](PRIVACY.md)**
 
 ## Requirements
